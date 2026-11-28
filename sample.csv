@@ -1,0 +1,9 @@
+outcome,reason,amount
+lost,price,12000
+lost,no decision,8000
+lost,price,15000
+lost,went with competitor,22000
+won,integration fit,18000
+won,speed to value,9000
+won,integration fit,30000
+lost,,5000

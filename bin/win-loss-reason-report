@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative '../lib/win_loss_reason_report'
+
+if ARGV.empty? || ARGV.include?('-h') || ARGV.include?('--help')
+  warn "usage: win-loss-reason-report deals.csv\nCSV columns: outcome (won or lost), reason, amount. More: https://www.onegtmlab.dev/glossary/sales-playbook"
+  exit 2
+end
+begin
+  print WinLossReasonReport.render(WinLossReasonReport.from_csv(File.read(ARGV[0])))
+rescue ArgumentError, Errno::ENOENT => e
+  abort "error: #{e.message}"
+end
