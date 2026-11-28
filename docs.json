@@ -1,0 +1,10 @@
+{
+  "name": "win-loss-reason-report",
+  "description": "Ruby command line tool and library: why deals were won or lost, ranked by count, share and amount, with the win rate.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
